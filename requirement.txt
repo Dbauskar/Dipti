@@ -1,0 +1,7 @@
+pytest
+playwright
+pytest-html
+pytest-metadata
+pytest-xdist
+python-dotenv
+openpyxl
